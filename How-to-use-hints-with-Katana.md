@@ -12,3 +12,6 @@
     * `cargo run -p sozo -- --manifest-path ./examples/vrf-oracle/Scarb.toml build`
     * `cargo run -p sozo -- --manifest-path ./examples/vrf-oracle/Scarb.toml migrate apply`
     * `cargo run -p sozo -- --manifest-path ./examples/vrf-oracle/Scarb.toml execute 0x5c70a663d6b48d8e4c6aaa9572e3735a732ac3765700d470463e670587852af spawn`
+
+## Defining custom hints
+Use `scarb hints-generate` from the cairo-hints project to generate the `Oracle.lock` file with hint definitions.
